@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:sequence_feature": {
+    "description": {
+      "identifier": "cavediamonds:ocean_vein_4"
+    },
+    "features": [
+      "cavediamonds:cave_select",
+      "cavediamonds:ocean_vein_next",
+      "cavediamonds:ocean_vein_next",
+      "cavediamonds:ocean_vein_next"
+    ]
+  }
+}

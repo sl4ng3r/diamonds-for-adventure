@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:aggregate_feature": {
+    "description": {
+      "identifier": "cavediamonds:ocean_vein_buried_select"
+    },
+    "features": [
+      "cavediamonds:ocean_vein_buried_stone",
+      "cavediamonds:ocean_vein_buried_deepslate"
+    ],
+    "early_out": "first_success"
+  }
+}

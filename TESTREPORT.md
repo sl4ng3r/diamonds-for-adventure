@@ -364,4 +364,8 @@ Der [Testbericht zu V63](experiments/balance-v63/README.md#ergebnis) enthält di
 
 ## Cave Diamonds 0.1.17 (V64)
 
-Der [Bedrock-Vergleich zu V64](experiments/balance-v64/README.md#vergleich-in-bedrock) vergleicht 192 Chunks mit v0.1.16. Der Wasserbonus erzeugte sieben zusätzliche seitlich wasserberührte Erzblöcke, darunter einen auf Y=−45. Das Paket liegt als [v0.1.17 unter dist](dist/cave-diamonds-v0.1.17.mcpack).
+Der [Bedrock-Vergleich zu V64](experiments/balance-v64/README.md#vergleich-in-bedrock) vergleicht 192 Chunks mit v0.1.16. Der Wasserbonus erzeugte sieben zusätzliche seitlich wasserberührte Erzblöcke, darunter einen auf Y=−45. Das historische [Paket v0.1.17](https://github.com/sl4ng3r/diamonds-for-adventure/blob/a26b85b/dist/cave-diamonds-v0.1.17.mcpack) ist im Git-Verlauf verfügbar.
+
+## Cave Diamonds 0.1.18 (V65)
+
+Der [Bedrock-Vergleich zu V65](experiments/balance-v65/README.md) dokumentiert Adergrößen und Wasserkontakt in 192 natürlich generierten Chunks sowie die kontrollierten Versuche an Boden, Wand und Decke. Die Ausdünnung erhielt die im Kontrollversuch erzeugten Adern vollständig. Das aktuelle Paket liegt als [v0.1.18 unter dist](dist/cave-diamonds-v0.1.18.mcpack).

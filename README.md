@@ -9,18 +9,18 @@ Ein **Minecraft-Bedrock-Behavior-Pack**: Diamanten sollen sich vor allem beim Er
 - Auf Y = −57 sollen ungefähr 15 % der eingeschlossenen Erzblöcke übrig bleiben. Die tatsächliche Ausbeute pro Spielzeit ist noch nicht gemessen.
 - Normale Diamanterze und Spielmechaniken sollen erhalten bleiben; Tests mit Realms, Konsolen, Verzauberungen und echten Spielern stehen noch aus.
 
-V64 ergänzt zusätzliche Diamantfunde an tiefen Unterwasserwänden im Ozean. Das Paket erhält ganze Adern mit Luft- oder Flüssigkeitskontakt und dünnt vollständig eingeschlossene Adern aus. Zusätzliche tiefe Höhlenfunde liegen bei Y=−48 oder tiefer. Die obere Höhlenregel reicht planmäßig bis Y=+30, die Ozeanregel bis Y=+35.
+V65 erweitert die Diamantfunde an Unterwasserflächen im Ozean auf überwiegend drei oder vier Erzblöcke. Die Bonusfunde in tiefen Meeresspalten sind darin enthalten. Das Paket erhält ganze Adern mit Luft- oder Flüssigkeitskontakt und dünnt vollständig eingeschlossene Adern aus. Zusätzliche tiefe Höhlenfunde liegen bei Y=−48 oder tiefer. Die obere Höhlenregel reicht planmäßig bis Y=+30, die Ozeanregel bis Y=+35.
 
-In 384 Bedrock-Testchunks von V63 blieben **alle 84 freiliegenden Adern** vollständig erhalten. Gegenüber Vanilla wurden bis Y=+16 **52 statt 44 luftberührte Fundstellen (+18,2 %)** gemessen. In den vier direkt mit V60 vergleichbaren Gebieten waren es **29 statt 26 (+11,5 %)**. Über alle sechs Gebiete blieben auf Y=−57 **21 statt 162 (13,0 %)** eingeschlossene Erzblöcke und oberhalb −20 bis +16 **285 statt 1.175 (24,3 %)**. Details stehen im [Testbericht zu V63](experiments/balance-v63/README.md#ergebnis). Die neue Ozeanregel hat einen [eigenen Bedrock-Vergleich](experiments/balance-v64/README.md).
+In 384 Bedrock-Testchunks von V63 blieben **alle 84 freiliegenden Adern** vollständig erhalten. Gegenüber Vanilla wurden bis Y=+16 **52 statt 44 luftberührte Fundstellen (+18,2 %)** gemessen. In den vier direkt mit V60 vergleichbaren Gebieten waren es **29 statt 26 (+11,5 %)**. Über alle sechs Gebiete blieben auf Y=−57 **21 statt 162 (13,0 %)** eingeschlossene Erzblöcke und oberhalb −20 bis +16 **285 statt 1.175 (24,3 %)**. Details stehen im [Testbericht zu V63](experiments/balance-v63/README.md#ergebnis). Den Erhalt der Unterwasseradern beim Ausdünnen und die gemessenen Adergrößen beschreibt der [Bedrock-Vergleich zu V65](experiments/balance-v65/README.md).
 
-Die aktuelle feste Paketversion ist [Cave Diamonds v0.1.17](dist/cave-diamonds-v0.1.17.mcpack). Erzeugung mit `python3 -m tools.build_v64 --package`. Vor einem Update einer bestehenden Welt eine Sicherung erstellen. Der Test hat die Ausdünnung gezielt ausgelöst. Automatische Ausführung beim Spielen und Realm-Leistung sind noch offen.
+Die aktuelle feste Paketversion ist [Cave Diamonds v0.1.18](dist/cave-diamonds-v0.1.18.mcpack). Erzeugung mit `python3 -m tools.build_v65 --package`. Vor einem Update einer bestehenden Welt eine Sicherung erstellen. Der Test hat die Ausdünnung gezielt ausgelöst. Automatische Ausführung beim Spielen und Realm-Leistung sind noch offen.
 
 ## Aufbau
 
 | Pfad | Inhalt |
 | --- | --- |
 | `prototype/behavior_pack/` | Ursprünglicher, in natürlichen Welten fehlgeschlagener Prototyp. |
-| `experiments/` | Getrennte Versionen, Messergebnisse und Dokumentation; insbesondere [V64](experiments/balance-v64/README.md). |
+| `experiments/` | Getrennte Versionen, Messergebnisse und Dokumentation; insbesondere [V65](experiments/balance-v65/README.md). |
 | `dist/` | Genau eine feste Paketdatei für die neueste Version und die [Ablagehinweise](dist/README.md). |
 | `diagnostics/behavior_pack/` | Separates Diagnose-Skript für Testwelten; keine Produktionsabhängigkeit. |
 | `reference/` | Zusammengefasste Vanilla-Referenzen und Messpläne. |

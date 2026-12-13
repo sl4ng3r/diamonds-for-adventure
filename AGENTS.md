@@ -213,3 +213,9 @@ In sechs gleich verorteten Vanilla-Vergleichen (384 Chunks) blieben alle 84 expo
 Feste Paketdatei `dist/cave-diamonds-v0.1.17.mcpack`, Builder `python3 -m tools.build_v64 --package`. V64 ergänzt zwei Suchversuche pro Ozean-Chunk bei Y=−52 bis +16. Jeder erfolgreiche Versuch setzt einen Diamanterzblock an eine Stein- oder Tiefenschieferwand mit Wasserkontakt. Die vorhandene Ozeanregel bis +35, die trockenen Höhlenregeln und der Ausdünnungsfilter entsprechen V63.
 
 Vergleich in drei Bedrock-Ausschnitten (192 Chunks): 29 Wasserfundstellen statt 21 gegenüber V63. Sieben neue Erzpositionen mit seitlichem Wasserkontakt, tiefste bei −45. Die Zahl der luftberührten Fundstellen blieb in diesen Ausschnitten gleich. Es wurde vor der Ausdünnung gescannt. Erreichbarkeit vom Meer und Realm-Leistung sind offen. Details: `experiments/balance-v64/README.md`.
+
+## Aktueller Stand V65 / Paket 0.1.18 (13. Dezember 2026)
+
+Feste Paketdatei `dist/cave-diamonds-v0.1.18.mcpack`, Builder `python3 -m tools.build_v65 --package`. Die normale Ozeanregel und der Bonus für tiefe Unterwasserwände wählen Adern mit drei oder vier Blöcken. Ein Block beginnt am Wasser, weitere wachsen in angrenzendes Gestein ohne direkten Luft- oder Flüssigkeitskontakt. Wo kein geeigneter Fels verfügbar ist, kann die Ader kürzer ausfallen. Die Höhenbänder, die Obergrenze Y=+35, trockene Höhlenregeln und Ausdünnung entsprechen V64.
+
+Bedrock-Vergleich in 192 Chunks: Sechs von sieben früheren Bonus-Einzelfunden lagen nun in Viereradern mit einem direkt wasserberührten Block. In der kontrollierten Ausdünnungsprobe blieben je eine Dreier- und Viererader vollständig erhalten. Details und Grenzen: `experiments/balance-v65/README.md`.

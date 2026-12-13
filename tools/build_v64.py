@@ -12,7 +12,7 @@ from tools.build_v63 import build_pack as build_v63
 
 TARGET = ROOT / 'experiments/balance-v64/behavior_pack'
 VERSION = (0, 1, 17)
-DIST = ROOT / 'dist/cave-diamonds-v0.1.17.mcpack'
+DIST = ROOT / 'data/package-archive/cave-diamonds-v0.1.17.mcpack'
 
 
 def build_pack(target=TARGET):

@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cavediamonds:ocean_vein_choice"
+    },
+    "features": [
+      [
+        "cavediamonds:ocean_vein_3",
+        1
+      ],
+      [
+        "cavediamonds:ocean_vein_4",
+        1
+      ]
+    ]
+  }
+}

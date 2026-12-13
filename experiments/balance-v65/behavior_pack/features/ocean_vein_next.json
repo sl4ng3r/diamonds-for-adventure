@@ -1,0 +1,17 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:aggregate_feature": {
+    "description": {
+      "identifier": "cavediamonds:ocean_vein_next"
+    },
+    "features": [
+      "cavediamonds:ocean_vein_step_east",
+      "cavediamonds:ocean_vein_step_west",
+      "cavediamonds:ocean_vein_step_north",
+      "cavediamonds:ocean_vein_step_south",
+      "cavediamonds:ocean_vein_step_down",
+      "cavediamonds:ocean_vein_step_up"
+    ],
+    "early_out": "first_success"
+  }
+}
