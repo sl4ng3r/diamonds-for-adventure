@@ -4,7 +4,7 @@ V63 setzt höchstens einen zusätzlichen Startpunkt pro Chunk auf Y=−54 bis �
 
 Der V61-Filter erhält freiliegende Adern vollständig und kann eingeschlossene Adern über Chunkgrenzen prüfen, wenn alle betroffenen Chunks geladen und markiert sind. Andere Höhlenregeln, die geplante Obergrenze +30 und die Ozeanregel bis +35 entsprechen V60.
 
-Lokales Spieltestpaket: [Cave Diamonds 0.1.16](../../dist/cave-diamonds-v0.1.16.mcpack). Erzeugung mit `python3 -m tools.build_v63 --package`.
+Historisches Paket: [Cave Diamonds 0.1.16](https://github.com/sl4ng3r/diamonds-for-adventure/blob/ed99efd/dist/cave-diamonds-v0.1.16.mcpack). Erzeugung im lokalen Archiv mit `python3 -m tools.build_v63 --package`.
 
 ## Ergebnis
 

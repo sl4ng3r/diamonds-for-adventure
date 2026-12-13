@@ -4,11 +4,10 @@ import shutil
 import subprocess
 from tempfile import TemporaryDirectory
 import unittest
-from zipfile import ZipFile
 
 from tools.build_v61 import build_pack
 from tools.build_v62 import build_pack as build_v62
-from tools.build_v63 import DIST as V63_PACKAGE, VERSION as V63_VERSION, build_pack as build_v63
+from tools.build_v63 import build_pack as build_v63
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / 'experiments/balance-v61/runtime/veins.js'
@@ -85,23 +84,3 @@ class V61BalanceTest(unittest.TestCase):
             new = json.loads((v63 / rule).read_text())
             old['minecraft:feature_rules']['distribution']['iterations'] = 1
             self.assertEqual(new, old)
-
-    def test_dist_contains_only_the_current_v63_package(self):
-        self.assertEqual(sorted(V63_PACKAGE.parent.glob('*.mcpack')), [V63_PACKAGE])
-
-    def test_dist_contains_the_current_v63_generation(self):
-        with TemporaryDirectory() as directory, ZipFile(V63_PACKAGE) as archive:
-            pack = build_v63(Path(directory) / 'pack')
-            files = {p.relative_to(pack).as_posix(): p
-                     for p in pack.rglob('*') if p.is_file() and p.name != 'manifest.json'}
-            self.assertIsNone(archive.testzip())
-            self.assertEqual(set(archive.namelist()), set(files) | {'manifest.json', 'pack_icon.png'})
-            for name, path in files.items():
-                self.assertEqual(archive.read(name), path.read_bytes(), name)
-            manifest = json.loads(archive.read('manifest.json'))
-            original = json.loads((pack / 'manifest.json').read_text())
-            self.assertEqual(manifest['header']['uuid'], original['header']['uuid'])
-            self.assertEqual(manifest['header']['version'], list(V63_VERSION))
-            self.assertEqual(manifest['dependencies'], original['dependencies'])
-            self.assertEqual([m['version'] for m in manifest['modules']],
-                             [list(V63_VERSION)] * len(original['modules']))

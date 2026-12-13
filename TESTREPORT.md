@@ -361,3 +361,7 @@ Aus demselben V57-Stand wurde `dist/cave-diamonds-v0.1.10.mcpack` gebaut. Der By
 ## Cave Diamonds 0.1.16 (V63)
 
 Der [Testbericht zu V63](experiments/balance-v63/README.md#ergebnis) enthält die Messwerte aus sechs Gebieten mit insgesamt 384 Bedrock-Chunks und den direkten Vergleich zu V60. Das dort getestete Paket liegt unter [dist/cave-diamonds-v0.1.16.mcpack](dist/cave-diamonds-v0.1.16.mcpack).
+
+## Cave Diamonds 0.1.17 (V64)
+
+Der [Bedrock-Vergleich zu V64](experiments/balance-v64/README.md#vergleich-in-bedrock) vergleicht 192 Chunks mit v0.1.16. Der Wasserbonus erzeugte sieben zusätzliche seitlich wasserberührte Erzblöcke, darunter einen auf Y=−45. Das Paket liegt als [v0.1.17 unter dist](dist/cave-diamonds-v0.1.17.mcpack).

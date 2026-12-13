@@ -207,3 +207,9 @@ Nutzerziel nun: um 10 % mehr getrennte luftberührte Fundstellen insgesamt genü
 Feste Paketdatei `dist/cave-diamonds-v0.1.16.mcpack`, Builder `python3 -m tools.build_v63 --package`. V63 setzt maximal einen zusätzlichen Versuch pro Chunk bei Y=−54 bis −52, wodurch Zusatzfunde auf Y=−48 oder tiefer liegen. Die Ozeanregel bleibt bis +35 aktiv. Der Filter erhält vollständige Adern mit Luft- oder Flüssigkeitskontakt und kann ganz eingeschlossene Adern über Grenzen zwischen geladenen markierten Chunks ausdünnen.
 
 In sechs gleich verorteten Vanilla-Vergleichen (384 Chunks) blieben alle 84 exponierten Adern erhalten. Bis +16 gab es 52/44 luftberührte Fundstellen, auf −57 21/162 eingeschlossene Blöcke und oberhalb −20 bis +16 285/1.175. In den vier direkt mit V60 vergleichbaren Gebieten waren es 29/26 Gruppen. Höchster natürlicher Fund war +19. Automatische Ausführung im Spielerbetrieb und Realm-Leistung bleiben offen. Methodik und Rohdatenverweise stehen in `experiments/balance-v63/README.md`.
+
+## Aktueller Stand V64 / Paket 0.1.17 (13. Dezember 2026)
+
+Feste Paketdatei `dist/cave-diamonds-v0.1.17.mcpack`, Builder `python3 -m tools.build_v64 --package`. V64 ergänzt zwei Suchversuche pro Ozean-Chunk bei Y=−52 bis +16. Jeder erfolgreiche Versuch setzt einen Diamanterzblock an eine Stein- oder Tiefenschieferwand mit Wasserkontakt. Die vorhandene Ozeanregel bis +35, die trockenen Höhlenregeln und der Ausdünnungsfilter entsprechen V63.
+
+Vergleich in drei Bedrock-Ausschnitten (192 Chunks): 29 Wasserfundstellen statt 21 gegenüber V63. Sieben neue Erzpositionen mit seitlichem Wasserkontakt, tiefste bei −45. Die Zahl der luftberührten Fundstellen blieb in diesen Ausschnitten gleich. Es wurde vor der Ausdünnung gescannt. Erreichbarkeit vom Meer und Realm-Leistung sind offen. Details: `experiments/balance-v64/README.md`.

@@ -9,18 +9,18 @@ Ein **Minecraft-Bedrock-Behavior-Pack**: Diamanten sollen sich vor allem beim Er
 - Auf Y = −57 sollen ungefähr 15 % der eingeschlossenen Erzblöcke übrig bleiben. Die tatsächliche Ausbeute pro Spielzeit ist noch nicht gemessen.
 - Normale Diamanterze und Spielmechaniken sollen erhalten bleiben; Tests mit Realms, Konsolen, Verzauberungen und echten Spielern stehen noch aus.
 
-V63 erhält ganze Adern mit Luft- oder Flüssigkeitskontakt und dünnt vollständig eingeschlossene Adern aus. Zusätzliche tiefe Höhlenfunde liegen bei Y=−48 oder tiefer. Die obere Höhlenregel reicht planmäßig bis Y=+30, die Ozeanregel bis Y=+35.
+V64 ergänzt zusätzliche Diamantfunde an tiefen Unterwasserwänden im Ozean. Das Paket erhält ganze Adern mit Luft- oder Flüssigkeitskontakt und dünnt vollständig eingeschlossene Adern aus. Zusätzliche tiefe Höhlenfunde liegen bei Y=−48 oder tiefer. Die obere Höhlenregel reicht planmäßig bis Y=+30, die Ozeanregel bis Y=+35.
 
-In 384 Bedrock-Testchunks blieben **alle 84 freiliegenden Adern** vollständig erhalten. Gegenüber Vanilla wurden bis Y=+16 **52 statt 44 luftberührte Fundstellen (+18,2 %)** gemessen. In den vier direkt mit V60 vergleichbaren Gebieten waren es **29 statt 26 (+11,5 %)**. Über alle sechs Gebiete blieben auf Y=−57 **21 statt 162 (13,0 %)** eingeschlossene Erzblöcke und oberhalb −20 bis +16 **285 statt 1.175 (24,3 %)**. Details und Grenzen stehen im [Testbericht zu V63](experiments/balance-v63/README.md#ergebnis).
+In 384 Bedrock-Testchunks von V63 blieben **alle 84 freiliegenden Adern** vollständig erhalten. Gegenüber Vanilla wurden bis Y=+16 **52 statt 44 luftberührte Fundstellen (+18,2 %)** gemessen. In den vier direkt mit V60 vergleichbaren Gebieten waren es **29 statt 26 (+11,5 %)**. Über alle sechs Gebiete blieben auf Y=−57 **21 statt 162 (13,0 %)** eingeschlossene Erzblöcke und oberhalb −20 bis +16 **285 statt 1.175 (24,3 %)**. Details stehen im [Testbericht zu V63](experiments/balance-v63/README.md#ergebnis). Die neue Ozeanregel hat einen [eigenen Bedrock-Vergleich](experiments/balance-v64/README.md).
 
-Die aktuelle feste Paketversion ist [Cave Diamonds v0.1.16](dist/cave-diamonds-v0.1.16.mcpack). Erzeugung mit `python3 -m tools.build_v63 --package`. Vor einem Update einer bestehenden Welt eine Sicherung erstellen. Der Test hat die Ausdünnung gezielt ausgelöst. Automatische Ausführung beim Spielen und Realm-Leistung sind noch offen.
+Die aktuelle feste Paketversion ist [Cave Diamonds v0.1.17](dist/cave-diamonds-v0.1.17.mcpack). Erzeugung mit `python3 -m tools.build_v64 --package`. Vor einem Update einer bestehenden Welt eine Sicherung erstellen. Der Test hat die Ausdünnung gezielt ausgelöst. Automatische Ausführung beim Spielen und Realm-Leistung sind noch offen.
 
 ## Aufbau
 
 | Pfad | Inhalt |
 | --- | --- |
 | `prototype/behavior_pack/` | Ursprünglicher, in natürlichen Welten fehlgeschlagener Prototyp. |
-| `experiments/` | Getrennte Versionen, Messergebnisse und Dokumentation; insbesondere [V63](experiments/balance-v63/README.md). |
+| `experiments/` | Getrennte Versionen, Messergebnisse und Dokumentation; insbesondere [V64](experiments/balance-v64/README.md). |
 | `dist/` | Genau eine feste Paketdatei für die neueste Version und die [Ablagehinweise](dist/README.md). |
 | `diagnostics/behavior_pack/` | Separates Diagnose-Skript für Testwelten; keine Produktionsabhängigkeit. |
 | `reference/` | Zusammengefasste Vanilla-Referenzen und Messpläne. |
@@ -51,7 +51,7 @@ Voraussetzungen sind Docker mit Compose und Unterstützung für `linux/amd64`. D
    docker compose logs -f
    ```
 
-Der Healthcheck prüft den Serverprozess, nicht das Add-on. Die Compose-Umgebung aktiviert bei einer neuen Testwelt den **ursprünglichen Prototyp**, nicht V63. Der Server nutzt Online-Authentifizierung und eine Allowlist. Port und Version sind in `.env` konfigurierbar; bei späterer Portänderung ist auch `server-port` in der bereits vorhandenen `data/server.properties` zu prüfen. Das Docker-Subnetz ist über `BEDROCK_NETWORK_SUBNET` einstellbar und muss frei von Überschneidungen mit lokalen Netzen, VPNs und anderen Docker-Netzen sein. Ein bestehendes Compose-Netz muss nach einer Subnetzänderung neu erstellt werden; dabei wird der Testserver kurz unterbrochen. `data/` enthält persistente Welten und wird bei Updates nicht automatisch ersetzt. Deploy Cockpit hat die Compose-Konfiguration lokal erkannt; eine Installation darüber wurde noch nicht nachgewiesen.
+Der Healthcheck prüft den Serverprozess, nicht das Add-on. Die Compose-Umgebung aktiviert bei einer neuen Testwelt den **ursprünglichen Prototyp**. Der Server nutzt Online-Authentifizierung und eine Allowlist. Port und Version sind in `.env` konfigurierbar; bei späterer Portänderung ist auch `server-port` in der bereits vorhandenen `data/server.properties` zu prüfen. Das Docker-Subnetz ist über `BEDROCK_NETWORK_SUBNET` einstellbar und muss frei von Überschneidungen mit lokalen Netzen, VPNs und anderen Docker-Netzen sein. Ein bestehendes Compose-Netz muss nach einer Subnetzänderung neu erstellt werden; dabei wird der Testserver kurz unterbrochen. `data/` enthält persistente Welten und wird bei Updates nicht automatisch ersetzt. Deploy Cockpit hat die Compose-Konfiguration lokal erkannt; eine Installation darüber wurde noch nicht nachgewiesen.
 
 ## Ältere V8-Vergleiche
 
